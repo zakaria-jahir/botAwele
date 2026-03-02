@@ -1,0 +1,216 @@
+Mémoire totale : 5.8 GiB
+Instanciation du bot "Random"
+7 classes ont été trouvées
+class awele.bot.demo.first.FirstBot
+class awele.bot.demo.random.RandomBot
+class awele.bot.demo.minmax.MinMaxBot
+class awele.bot.demo.last.LastBot
+class awele.bot.demo.knn2.Knn2Bot
+class awele.bot.competitor.JahirBot
+class awele.bot.demo.knn1.Knn1Bot
+
+Bot 1/7
+Classe : awele.bot.demo.first.FirstBot
+Instanciation du bot "First"
+Nom du bot : First
+Temps d'apprentissage : 00:00:00.000
+Durée d'une prise de décision : 00:00:00.000
+Usage mémoire : 167.3 KiB
+Usage mémoire maximum : 572.7 KiB
+
+Bot 2/7
+Classe : awele.bot.demo.random.RandomBot
+Instanciation du bot "Random"
+Nom du bot : Random
+Temps d'apprentissage : 00:00:00.000
+Durée d'une prise de décision : 00:00:00.000
+Usage mémoire : 0 B
+Usage mémoire maximum : 374.4 KiB
+
+Bot 3/7
+Classe : awele.bot.demo.minmax.MinMaxBot
+Instanciation du bot "MinMax"
+Nom du bot : MinMax
+Temps d'apprentissage : 00:00:00.000
+Durée d'une prise de décision : 00:00:00.126
+Bot "MinMax" disqualifié : durée d'une prise de décision trop long
+
+Bot 4/7
+Classe : awele.bot.demo.last.LastBot
+Instanciation du bot "Last"
+Nom du bot : Last
+Temps d'apprentissage : 00:00:00.000
+Durée d'une prise de décision : 00:00:00.000
+Usage mémoire : 104 B
+Usage mémoire maximum : 896.1 KiB
+
+Bot 5/7
+Classe : awele.bot.demo.knn2.Knn2Bot
+Instanciation du bot "k-NN2"
+Nom du bot : k-NN2
+Temps d'apprentissage : 00:00:00.013
+Durée d'une prise de décision : 00:00:00.000
+Usage mémoire : 25.1 KiB
+Usage mémoire maximum : 1.6 MiB
+
+Bot 6/7
+Classe : awele.bot.competitor.JahirBot
+Instanciation du bot "jahirBot"
+Nom du bot : jahirBot
+Temps d'apprentissage : 00:00:00.000
+Durée d'une prise de décision : 00:00:00.035
+Usage mémoire : 968 B
+Usage mémoire maximum : 36.0 MiB
+
+Bot 7/7
+Classe : awele.bot.demo.knn1.Knn1Bot
+Instanciation du bot "k-NN1"
+Nom du bot : k-NN1
+Temps d'apprentissage : 00:00:00.001
+Durée d'une prise de décision : 00:00:00.000
+Usage mémoire : 12.8 KiB
+Usage mémoire maximum : 1.2 MiB
+
+6 bots ont été instanciés
+Durée du chargement : 00:00:08.009
+Mémoire utilisée : 6.8 MiB
+
+Que le championnat commence !
+
+Affrontement 1/15
+First vs. Random
+Score : 1.49 - 1.49
+Égalité
+Nombre de coups joués : 152.045 par match
+Durée : 00:00:00.000 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 2/15
+First vs. Last
+Score : 0.0 - 3.0
+Last a gagné
+Nombre de coups joués : 291.5 par match
+Durée : 00:00:00.000 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 3/15
+First vs. k-NN2
+Score : 0.36 - 2.64
+k-NN2 a gagné
+Nombre de coups joués : 193.895 par match
+Durée : 00:00:00.003 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 4/15
+First vs. jahirBot
+Score : 0.0 - 3.0
+jahirBot a gagné
+Nombre de coups joués : 43.5 par match
+Durée : 00:00:00.786 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 5/15
+First vs. k-NN1
+Score : 0.65 - 2.33
+k-NN1 a gagné
+Nombre de coups joués : 196.18 par match
+Durée : 00:00:00.001 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 6/15
+Random vs. Last
+Score : 0.09 - 2.91
+Last a gagné
+Nombre de coups joués : 111.355 par match
+Durée : 00:00:00.000 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 7/15
+Random vs. k-NN2
+Score : 0.38 - 2.6
+k-NN2 a gagné
+Nombre de coups joués : 78.78 par match
+Durée : 00:00:00.000 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 8/15
+Random vs. jahirBot
+Score : 0.0 - 3.0
+jahirBot a gagné
+Nombre de coups joués : 42.14 par match
+Durée : 00:00:00.726 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 9/15
+Random vs. k-NN1
+Score : 0.43 - 2.56
+k-NN1 a gagné
+Nombre de coups joués : 75.985 par match
+Durée : 00:00:00.000 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 10/15
+Last vs. k-NN2
+Score : 2.97 - 0.03
+Last a gagné
+Nombre de coups joués : 119.505 par match
+Durée : 00:00:00.001 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 11/15
+Last vs. jahirBot
+Score : 0.0 - 3.0
+jahirBot a gagné
+Nombre de coups joués : 60.5 par match
+Durée : 00:00:01.854 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 12/15
+Last vs. k-NN1
+Score : 2.65 - 0.34
+Last a gagné
+Nombre de coups joués : 131.71 par match
+Durée : 00:00:00.000 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 13/15
+k-NN2 vs. jahirBot
+Score : 0.0 - 3.0
+jahirBot a gagné
+Nombre de coups joués : 52.58 par match
+Durée : 00:00:00.967 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 14/15
+k-NN2 vs. k-NN1
+Score : 1.56 - 1.44
+k-NN2 a gagné
+Nombre de coups joués : 77.81 par match
+Durée : 00:00:00.001 par match
+Mémoire utilisée : 6.4 MiB
+
+Affrontement 15/15
+jahirBot vs. k-NN1
+Score : 3.0 - 0.0
+jahirBot a gagné
+Nombre de coups joués : 48.16 par match
+Durée : 00:00:01.008 par match
+Mémoire utilisée : 6.4 MiB
+
+Durée du championnat : 00:17:51.491
+
+Scores finaux :
+First : 2.5
+Random : 2.39
+Last : 11.53
+k-NN2 : 6.83
+jahirBot : 15.0
+k-NN1 : 6.67
+
+Rangs :
+1. jahirBot : 15.0
+2. Last : 11.53
+3. k-NN2 : 6.83
+4. k-NN1 : 6.67
+5. First : 2.5
+6. Random : 2.39
